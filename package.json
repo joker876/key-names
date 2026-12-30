@@ -4,14 +4,16 @@
     "description": "Convert key codes to easily readable names.",
     "main": "dist/index.js",
     "files": [
-        "dist/*"
+        "dist/*",
+        "!dist/*.spec.*",
+        "!dist/browser"
     ],
     "type": "module",
     "types": "dist/index.d.ts",
     "scripts": {
         "test": "npm run build && npx jasmine",
         "start": "ts-node-dev --respawn src/index.ts",
-        "build": "rmdir /s /Q dist & tsc",
+        "build": "node -e \"fs.rmSync('dist', { recursive: true, force: true })\" && tsc",
         "build-web": "npm run build && npm exec webpack",
         "deploy": "gh-pages -d dist/browser"
     },

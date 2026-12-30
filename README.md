@@ -1,7 +1,7 @@
 # key-display-names
 ![npm](https://img.shields.io/npm/v/key-display-names?label=version) ![NPM](https://img.shields.io/npm/l/key-display-names) ![npm bundle size](https://img.shields.io/bundlephobia/min/key-display-names)
 
-Manage your undo/redo operations with ease!
+Convert key codes to easily readable names.
 
 ## Highlights
 * Supports TypeScript!
@@ -20,7 +20,7 @@ npm install key-display-names --save
 ### Browser
 Import the script:
 ```html
-<script src="https://joker876.github.io/key-names/key-names.min.js">
+<script src="https://joker876.github.io/key-names/key-names.min.js"></script>
 ```
 And access the function from a global object:
 ```js
@@ -39,5 +39,5 @@ The **keyToString** function converts a computer-readable key code string to a h
 
 The main purpose for this function is to be used for displaying keyboard shortcuts and other similar cases.
 
-* `key` - the key code string to convert. In most cases case-insensitive, however for 100% reliability use PascalCase.
+* `key` - the key code string to convert. Known keys are case-insensitive. For other keys use PascalCase, so that they can be split into words.
 * `useShort` - whether the output string should use a shortened version, if available. Optional, defaults to `true`.       
