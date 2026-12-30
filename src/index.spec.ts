@@ -86,7 +86,7 @@ describe('keyToString - Numpad Operators', () => {
 describe('keyToString - Special Cases', () => {
   it('should handle the space character', () => {
     expect(keyToString(' ')).toBe('⎵');
-    expect(keyToString(' ', false)).toBe('Space');
+    expect(keyToString(' ', false)).toBe('⎵ Space');
   });
   it('should name the Windows keys consistently', () => {
     for (const key of ['Meta', 'MetaLeft', 'OSLeft']) {

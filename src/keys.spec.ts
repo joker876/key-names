@@ -11,7 +11,7 @@ const MAPPED_KEYS: Record<string, Row[]> = {
   'whitespace and editing': [
     [['Tab'], 'Tab ↹'],
     [['Enter'], '↵ Enter'],
-    [['Space', ' ', 'Spacebar'], '⎵', 'Space'],
+    [['Space', ' ', 'Spacebar'], '⎵', '⎵ Space'],
     [['Backspace', 'Back', 'Bcksp'], 'Bcksp', 'Backspace'],
     [['Insert', 'Ins'], 'Ins', 'Insert'],
     [['Delete', 'Del'], 'Del', 'Delete'],
